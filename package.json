@@ -1,6 +1,6 @@
 {
   "name": "film-awards-api",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "main": "index.js",
   "license": "MIT",
   "scripts": {
@@ -17,5 +17,8 @@
     "sqlite3": "^5.1.7",
     "swagger-jsdoc": "^6.2.8",
     "swagger-ui-express": "^5.0.0"
+  },
+  "overrides": {
+    "tar": "^8.0.0"
   }
 }
