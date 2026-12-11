@@ -1,6 +1,6 @@
 {
   "name": "film-awards-api",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "main": "index.js",
   "license": "MIT",
   "scripts": {
@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^4.19.2",
+    "express": "^4.22.3",
     "nodemon": "^3.1.0",
     "sqlite3": "^5.1.7",
     "swagger-jsdoc": "^6.2.8",
